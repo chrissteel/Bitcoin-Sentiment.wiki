@@ -1,6 +1,26 @@
 Welcome to the Practicum wiki!
 
-Table of Contents:
+### Data Collection
+* API calls
+* Sentiment analysis
+  * Removal of stop words
+  * Lemmatization
+  * Sentiment scoring
+    * Individual words
+    * Articles
+    * Publication dates
+* Bitcoin prices
 
-1. Data Mining
-2. Sentiment Analysis
+
+### Analysis
+* Relationship between news sentiment and market movement
+* News sentiment feedback effect hypothesis
+  * The contemporaneous relationship between news sentiment and market movement
+  * Linear regression across different time lags
+  * Vector autoregression (VAR) model
+  * Granger causality test
+
+### Discussion
+* Summary of findings
+* Limitations
+* Future projects
