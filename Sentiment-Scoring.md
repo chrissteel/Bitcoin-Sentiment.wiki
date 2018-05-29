@@ -1,0 +1,1 @@
+This is the criteria by which the sentiments in each article will be scored, and how scores will be added to the database.
